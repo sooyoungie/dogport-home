@@ -3,6 +3,7 @@ import Section from "../components/section";
 import { WorkGridItem } from "../components/grid-item";
 import cicilEyecatcher from "../public/images/works/cicil-eyecatcher.jpg";
 import nikelEyecatcher from "../public/images/works/nikel-eyecatcher.jpg";
+import mandiriEyecatcher from "../public/images/works/mandiri-eyecatcher.jpg";
 import Layout from "../components/layouts/article";
 
 const Works = () => {
@@ -34,6 +35,17 @@ const Works = () => {
                             A financial technology platform that helps banks and non banks improve access 
                             to financial services by leveraging technology and analytics to deliver a suite of
                             products the customers in Indonesia.
+                        </WorkGridItem>
+                    </Section>
+                    <Section>
+                        <WorkGridItem
+                            id="mandiri"
+                            title="Mandiri"
+                            thumbnail={mandiriEyecatcher}
+                            >
+                            Largest State-owned bank in Indonesia. Regulated by OJK and Bank Indonesia, 
+                            with customer deposits insured by the Indonesia Deposit Insurance Corporation (LPS) 
+                            up to Rp 2 billion per customer per bank
                         </WorkGridItem>
                     </Section>
                 </SimpleGrid>

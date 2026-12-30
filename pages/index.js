@@ -35,7 +35,7 @@ const Page = () => {
                         <Heading as="h2" variant="page-title">
                             Andika Wiguna
                         </Heading>
-                        <p>Digital Wizard ( Developer / Tech Enthusiast / Foodie )</p>
+                        <p>Digital Wizard ( Developer / AI Workflow Engineer / Tech Enthusiast / Foodie )</p>
                     </Box>
                     <Box
                         flexShrink={0}
@@ -102,6 +102,10 @@ const Page = () => {
                     <BioSection>
                         <BioYear>2023 - 2024</BioYear>
                         Working as a Senior Frontend Engineer at NIKEL.
+                    </BioSection>
+                    <BioSection>
+                        <BioYear>2026 - 2026</BioYear>
+                        Working as a Senior Frontend Engineer at Bank Mandiri.
                     </BioSection>
                 </Section>
                 <Section delay={0.3}>
